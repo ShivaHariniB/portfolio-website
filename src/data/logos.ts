@@ -1,5 +1,5 @@
 import type { IconType } from 'react-icons'
-import { FaAws, FaJava, FaHtml5, FaCss3 } from 'react-icons/fa6'
+import { FaAws, FaJava, FaHtml5, FaCss3, FaLinkedinIn } from 'react-icons/fa6'
 import {
   SiAndroidstudio,
   SiApachecordova,
@@ -47,4 +47,5 @@ export const logos: Record<string, Logo> = {
   Vite: { icon: SiVite, color: '#8B8FFF', lightColor: '#646CFF' },
   HTML5: { icon: FaHtml5, color: '#E34F26' },
   CSS3: { icon: FaCss3, color: '#1572B6' },
+  LinkedIn: { icon: FaLinkedinIn, color: '#0A66C2' },
 }
