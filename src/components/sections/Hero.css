@@ -76,7 +76,7 @@
 }
 
 .hero__title-accent {
-  color: hsl(var(--primary));
+  color: hsl(var(--primary-text));
 }
 
 .hero__photo {
@@ -142,7 +142,7 @@
   margin-top: 0.5rem;
   font-weight: 700;
   font-size: 1rem;
-  color: hsl(var(--primary));
+  color: hsl(var(--primary-text));
 }
 
 .hero__actions {

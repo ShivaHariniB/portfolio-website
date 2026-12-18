@@ -39,7 +39,7 @@
 }
 
 .navbar__theme:hover {
-  color: hsl(var(--primary));
+  color: hsl(var(--primary-text));
 }
 
 .navbar__links {
@@ -59,7 +59,7 @@
 
 .navbar__link:hover,
 .navbar__link--active {
-  color: hsl(var(--primary));
+  color: hsl(var(--primary-text));
 }
 
 @media (max-width: 420px) {

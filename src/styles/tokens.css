@@ -9,6 +9,7 @@
   --card: 0 0% 100%;
   --card-foreground: 0 0% 10%;
   --primary: 334 58% 36%;
+  --primary-text: 334 58% 36%;
   --primary-foreground: 0 0% 100%;
   --secondary: 0 0% 96%;
   --muted: 0 0% 96%;
@@ -38,6 +39,7 @@
   --card: 220 15% 11%;
   --card-foreground: 0 0% 96%;
   --primary: 334 56% 40%;
+  --primary-text: 338 77% 67%;
   --primary-foreground: 0 0% 100%;
   --secondary: 220 12% 14%;
   --muted: 220 12% 14%;

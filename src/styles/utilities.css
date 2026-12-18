@@ -69,5 +69,5 @@
   font-size: clamp(2rem, 5vw, 3.25rem);
   font-weight: 700;
   line-height: 1.05;
-  color: hsl(var(--primary));
+  color: hsl(var(--primary-text));
 }

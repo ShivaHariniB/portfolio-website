@@ -3,7 +3,7 @@
 }
 
 .section-heading--accent .section-heading__title {
-  color: hsl(var(--primary));
+  color: hsl(var(--primary-text));
 }
 
 .section-heading--spaced {

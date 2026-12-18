@@ -28,7 +28,7 @@
 
 .footer__nav a:hover,
 .footer__mail:hover {
-  color: hsl(var(--primary));
+  color: hsl(var(--primary-text));
 }
 
 /* The button and social icons are shared components; this only places them. */
@@ -56,7 +56,7 @@
 
 .footer__credit {
   font-weight: 600;
-  color: hsl(var(--primary));
+  color: hsl(var(--primary-text));
 }
 
 @media (max-width: 640px) {

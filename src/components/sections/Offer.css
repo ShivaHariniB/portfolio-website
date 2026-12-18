@@ -52,7 +52,7 @@
 
 .offer-card__points svg {
   flex: none;
-  color: hsl(var(--primary));
+  color: hsl(var(--primary-text));
 }
 
 @media (max-width: 860px) {

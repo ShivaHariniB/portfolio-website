@@ -55,7 +55,7 @@
 .timeline__org {
   font-size: 0.9375rem;
   font-weight: 500;
-  color: hsl(var(--primary));
+  color: hsl(var(--primary-text));
 }
 
 .timeline__points {
