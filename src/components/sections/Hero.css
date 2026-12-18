@@ -82,6 +82,7 @@
 .hero__photo {
   position: absolute;
   left: 50%;
+  height: auto;
   top: clamp(40px, 6vw, 90px);
   transform: translateX(-50%);
   width: clamp(220px, 32vw, 475px);

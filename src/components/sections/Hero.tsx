@@ -68,7 +68,18 @@ export function Hero() {
           <span>{first}</span>
           <span className="hero__title-accent">{second}</span>
         </h1>
-        <img className="hero__photo" src={site.heroPhoto} alt={site.name} />
+        <picture>
+          <source type="image/avif" srcSet={site.heroPhoto.sources.avif} sizes="clamp(220px, 32vw, 475px)" />
+          <source type="image/webp" srcSet={site.heroPhoto.sources.webp} sizes="clamp(220px, 32vw, 475px)" />
+          <img
+            className="hero__photo"
+            src={site.heroPhoto.img.src}
+            width={site.heroPhoto.img.w}
+            height={site.heroPhoto.img.h}
+            alt={site.name}
+            fetchPriority="high"
+          />
+        </picture>
       </div>
 
       <div className="hero__foot">

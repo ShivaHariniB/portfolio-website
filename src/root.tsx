@@ -4,7 +4,11 @@ import { Links, Meta, Outlet, Scripts, ScrollRestoration } from 'react-router'
 import './styles/tokens.css'
 import './styles/global.css'
 import './styles/utilities.css'
+import latinFont from '@fontsource-variable/plus-jakarta-sans/files/plus-jakarta-sans-latin-wght-normal.woff2?url'
 
+export const links = () => [
+  { rel: 'preload', href: latinFont, as: 'font', type: 'font/woff2', crossOrigin: 'anonymous' },
+]
 // Set the theme before first paint to avoid a flash. Dark is the default.
 const themeScript = `try {
   var t = localStorage.getItem('theme')

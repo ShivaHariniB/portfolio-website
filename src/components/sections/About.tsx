@@ -54,7 +54,27 @@ export function About() {
         </Reveal>
 
         <Reveal delay={120}>
-          <img className="about__photo" src={site.aboutPhoto} alt={site.name} />
+          <picture>
+            <source
+              type="image/avif"
+              srcSet={site.aboutPhoto.sources.avif}
+              sizes="(max-width: 760px) 16rem, 21rem"
+            />
+            <source
+              type="image/webp"
+              srcSet={site.aboutPhoto.sources.webp}
+              sizes="(max-width: 760px) 16rem, 21rem"
+            />
+            <img
+              className="about__photo"
+              src={site.aboutPhoto.img.src}
+              width={site.aboutPhoto.img.w}
+              height={site.aboutPhoto.img.h}
+              alt={site.name}
+              loading="lazy"
+              decoding="async"
+            />
+          </picture>
         </Reveal>
       </div>
 

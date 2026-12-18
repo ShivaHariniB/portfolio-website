@@ -1,5 +1,5 @@
-import aboutPhoto from '@/assets/images/harini-about.jpg'
-import heroPhoto from '@/assets/images/harini-hero.png'
+import aboutPhoto from '@/assets/images/harini-about.jpg?w=336;666&format=avif;webp;jpg&as=picture'
+import heroPhoto from '@/assets/images/harini-hero.png?w=480;950&format=avif;webp;png&as=picture'
 
 export const site = {
   name: 'Harini Balakumaran',
