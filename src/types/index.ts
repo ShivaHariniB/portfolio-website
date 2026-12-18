@@ -20,12 +20,6 @@ export interface TimelineEntry {
 export interface SkillGroup {
   title: string
   items: string[]
-  /**
-   * How the chips appear on scroll:
-   * `ltr` reveals each chip's text from left to right,
-   * `ttb` drops each chip's text in from the top.
-   */
-  reveal: 'ltr' | 'ttb'
 }
 
 export interface OfferCard {
@@ -33,10 +27,4 @@ export interface OfferCard {
   title: string
   points: string[]
   highlight?: boolean
-}
-
-export interface ContactPayload {
-  name: string
-  email: string
-  message: string
 }

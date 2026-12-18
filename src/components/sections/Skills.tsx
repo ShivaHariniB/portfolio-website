@@ -15,7 +15,7 @@ export function Skills() {
           <Reveal key={group.title} delay={i * 100}>
             <Card className="skills__group">
               <h3 className="card-title skills__group-title">{group.title}</h3>
-              <ul className={`skills__chips skills__chips--${group.reveal}`}>
+              <ul className="skills__chips">
                 {group.items.map((item, n) => (
                   // Chips appear one after another once the group scrolls into view.
                   <Card

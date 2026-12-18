@@ -2,26 +2,25 @@ import type { OfferCard, SkillGroup } from '@/types'
 
 export const skillGroups: SkillGroup[] = [
   {
-    title: 'Engineering',
-    reveal: 'ttb',
-    items: ['JavaScript', 'TypeScript', 'React', 'Java', 'Kotlin', 'Cordova', 'HTML5 / CSS3', 'REST APIs'],
+    title: 'Languages',
+    items: ['JavaScript', 'TypeScript', 'Java', 'Kotlin', 'SQL (MySQL)', 'HTML5', 'CSS3'],
   },
   {
-    title: 'Data & Analytics',
-    reveal: 'ltr',
-    items: ['SQL (MySQL)', 'Python', 'Jupyter', 'Generative AI workflows', 'Statistical modeling'],
+    title: 'Frameworks and integration',
+    items: ['React', 'Cordova', 'REST APIs', 'Native module integration'],
   },
   {
-    title: 'Cloud & Tools',
-    reveal: 'ttb',
+    title: 'DevOps and tools',
+    items: ['Jenkins', 'Git', 'Postman', 'Android Studio', 'VS Code', 'IntelliJ IDEA'],
+  },
+  {
+    title: 'Concepts',
     items: [
-      'AWS (learning)',
-      'Jenkins CI/CD',
-      'Git',
-      'Postman',
-      'Android Studio',
-      'VS Code',
-      'IntelliJ IDEA',
+      'OOP',
+      'SOLID principles',
+      'Design patterns',
+      'Data structures and algorithms',
+      'Responsive design',
     ],
   },
 ]
