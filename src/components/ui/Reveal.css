@@ -1,4 +1,4 @@
-.reveal {
+[data-motion] .reveal {
   opacity: 0;
   transform: translateY(24px);
   transition:
@@ -6,7 +6,7 @@
     transform 0.7s ease;
 }
 
-.reveal--visible {
+[data-motion] .reveal--visible {
   opacity: 1;
   transform: none;
 }

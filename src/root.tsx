@@ -11,6 +11,9 @@ const themeScript = `try {
   document.documentElement.dataset.theme = t === 'light' || t === 'dark' ? t : 'dark'
 } catch (e) {
   document.documentElement.dataset.theme = 'dark'
+}
+if (window.matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+  document.documentElement.dataset.motion = ''
 }`
 
 export function Layout({ children }: { children: React.ReactNode }) {
