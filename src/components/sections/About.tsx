@@ -3,8 +3,6 @@ import { Button } from '@/components/ui/Button'
 import { Reveal } from '@/components/ui/Reveal'
 import { SectionHeading } from '@/components/ui/SectionHeading'
 import { SocialLinks } from '@/components/ui/SocialLinks'
-import { Timeline } from '@/components/ui/Timeline'
-import { education, experience } from '@/data/experience'
 import { site } from '@/data/site'
 import './About.css'
 
@@ -48,8 +46,8 @@ export function About() {
 
           <SocialLinks className="about__social" />
 
-          <Button href="#work" arrow className="about__cta">
-            View Work
+          <Button href="#experience" arrow className="about__cta">
+            View Experience
           </Button>
         </Reveal>
 
@@ -76,19 +74,6 @@ export function About() {
             />
           </picture>
         </Reveal>
-      </div>
-
-      <div className="about__band">
-        <div className="container about__columns">
-          <Reveal>
-            <h3 className="about__h3">Experience</h3>
-            <Timeline entries={experience} />
-          </Reveal>
-          <Reveal delay={120}>
-            <h3 className="about__h3">Education</h3>
-            <Timeline entries={education} />
-          </Reveal>
-        </div>
       </div>
     </Section>
   )

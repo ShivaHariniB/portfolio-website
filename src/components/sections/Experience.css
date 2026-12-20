@@ -1,0 +1,23 @@
+.experience {
+  background: hsl(var(--accent));
+  padding-block: clamp(3.5rem, 8vw, 5.5rem);
+}
+
+.experience__columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(2rem, 5vw, 4rem);
+}
+
+.experience__h3 {
+  margin-bottom: 1.75rem;
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: hsl(var(--accent-foreground));
+}
+
+@media (max-width: 860px) {
+  .experience__columns {
+    grid-template-columns: 1fr;
+  }
+}

@@ -73,8 +73,8 @@ export function Hero() {
         <p className="hero__text text-muted">{site.heroText}</p>
         <div className="hero__actions">
           <div className="hero__buttons">
-            <Button href="#work" arrow>
-              View Work
+            <Button href="#experience" arrow>
+              View Experience
             </Button>
             <Button href={site.resume} variant="outline" download>
               Download Resume

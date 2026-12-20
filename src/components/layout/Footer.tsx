@@ -23,8 +23,8 @@ export function Footer() {
           </div>
 
           <div className="footer__actions">
-            <Button href="#work" arrow>
-              View Work
+            <Button href="#experience" arrow>
+              View Experience
             </Button>
             <SocialLinks />
           </div>
