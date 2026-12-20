@@ -10,9 +10,11 @@ export const site = {
   location: 'Seattle, WA',
   linkedin: 'https://www.linkedin.com/in/shiva-harini-balakumaran-605ba2171/',
   github: 'https://github.com/ShivaHariniB',
-  heroTitle: ['SOFTWARE', 'ENGINEER'] as const,
-  heroLead: 'Software Engineer & Data-Driven Builder',
-  heroText: 'I build React and Android products, now adding data, analytics and cloud at UW Foster.',
+  heroTitle: ['Harini', 'Balakumaran'] as const,
+  heroLead: 'Software engineer. I build web and mobile apps with React, Java and Kotlin.',
+  heroText:
+    "Three years at Zoho, GoFrugal and Star Systems. Now doing my Master's in Information Systems at the University of Washington.",
+  heroStatus: 'Open to full-time roles in the Greater Seattle area',
   /** Place the PDF at public/Harini_Resume.pdf */
   resume: '/Harini_Resume.pdf',
   heroPhoto,

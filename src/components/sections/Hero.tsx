@@ -1,5 +1,6 @@
 import type { CSSProperties } from 'react'
 import { Button } from '@/components/ui/Button'
+import { SocialLinks } from '@/components/ui/SocialLinks'
 import { site } from '@/data/site'
 import './Hero.css'
 
@@ -63,14 +64,39 @@ export function Hero() {
         ))}
       </div>
 
-      <div className="hero__stage">
+      <div className="hero__copy">
         <h1 className="hero__title">
           <span>{first}</span>
           <span className="hero__title-accent">{second}</span>
         </h1>
+        <p className="hero__lead">{site.heroLead}</p>
+        <p className="hero__text text-muted">{site.heroText}</p>
+        <div className="hero__actions">
+          <div className="hero__buttons">
+            <Button href="#work" arrow>
+              View Work
+            </Button>
+            <Button href={site.resume} variant="outline" download>
+              Download Resume
+            </Button>
+          </div>
+          <SocialLinks />
+        </div>
+        <p className="hero__status text-muted">{site.heroStatus}</p>
+      </div>
+
+      <div className="hero__media">
         <picture>
-          <source type="image/avif" srcSet={site.heroPhoto.sources.avif} sizes="clamp(220px, 32vw, 475px)" />
-          <source type="image/webp" srcSet={site.heroPhoto.sources.webp} sizes="clamp(220px, 32vw, 475px)" />
+          <source
+            type="image/avif"
+            srcSet={site.heroPhoto.sources.avif}
+            sizes="(max-width: 900px) 78vw, 44vw"
+          />
+          <source
+            type="image/webp"
+            srcSet={site.heroPhoto.sources.webp}
+            sizes="(max-width: 900px) 78vw, 44vw"
+          />
           <img
             className="hero__photo"
             src={site.heroPhoto.img.src}
@@ -80,22 +106,6 @@ export function Hero() {
             fetchPriority="high"
           />
         </picture>
-      </div>
-
-      <div className="hero__foot">
-        <div className="hero__intro">
-          <p className="hero__lead">{site.heroLead}</p>
-          <p className="text-muted">{site.heroText}</p>
-          <p className="hero__name">{site.name}</p>
-        </div>
-        <div className="hero__actions">
-          <Button href="#work" arrow>
-            View Work
-          </Button>
-          <Button href={site.resume} variant="outline" download>
-            Download Resume
-          </Button>
-        </div>
       </div>
     </section>
   )

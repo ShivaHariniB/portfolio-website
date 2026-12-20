@@ -1,11 +1,23 @@
 .hero {
+  --glow: 0.16;
   position: relative;
   overflow: hidden;
   min-height: 100svh;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  padding-block: 7rem 3rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  /* Both columns end on the same line: the photo's bottom meets the status line. */
+  align-content: center;
+  align-items: end;
+  gap: clamp(1rem, 4vw, 4rem);
+  padding: 7rem var(--gutter-wide) 3rem;
+  /* One shared background: a pink glow behind the photo and a faint one top left. */
+  background:
+    radial-gradient(46rem 38rem at 76% 62%, hsl(var(--primary) / var(--glow)), transparent 68%),
+    radial-gradient(34rem 26rem at 6% 8%, hsl(var(--primary) / calc(var(--glow) * 0.4)), transparent 65%);
+}
+
+[data-theme='dark'] .hero {
+  --glow: 0.38;
 }
 
 .hero__dots {
@@ -56,19 +68,16 @@
   }
 }
 
-.hero__stage {
+.hero__copy {
   position: relative;
-  margin: auto;
-  padding-inline: var(--gutter);
+  z-index: 2;
 }
 
 .hero__title {
-  /* Scales with the screen (8.24vw) up to a maximum of 8.24rem. */
-  font-size: clamp(3rem, 8.24vw, 8.24rem);
-  font-weight: 900;
-  line-height: 1;
-  text-align: center;
-  letter-spacing: -0.01em;
+  font-size: clamp(3rem, 7.2vw, 8rem);
+  font-weight: 800;
+  line-height: 0.98;
+  letter-spacing: -0.035em;
 }
 
 .hero__title span {
@@ -79,92 +88,95 @@
   color: hsl(var(--primary-text));
 }
 
-.hero__photo {
-  position: absolute;
-  left: 50%;
-  height: auto;
-  top: clamp(40px, 6vw, 90px);
-  transform: translateX(-50%);
-  width: clamp(220px, 32vw, 475px);
-  z-index: 2;
-  /* Head, neck and shoulders only: fade the bottom edge into the page. */
-  -webkit-mask-image: linear-gradient(to bottom, #000 80%, transparent 100%);
-  mask-image: linear-gradient(to bottom, #000 80%, transparent 100%);
-  animation: rise 1s ease both;
-  transition:
-    translate 0.3s ease,
-    rotate 0.3s ease,
-    scale 0.3s ease;
-}
-
-/* On hover the photo lifts, grows slightly and tilts. */
-.hero__photo:hover {
-  translate: 0 -8px;
-  rotate: -2deg;
-  scale: 1.03;
-}
-
-@keyframes rise {
-  from {
-    opacity: 0;
-    transform: translate(-50%, 40px);
-  }
-  to {
-    opacity: 1;
-    transform: translate(-50%, 0);
-  }
-}
-
-.hero__foot {
-  position: relative;
-  z-index: 3;
-  margin-top: clamp(190px, 18vw, 260px);
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 1.5rem;
-  width: 100%;
-  /* Full width with small side margins, like the other sections. */
-  padding-inline: var(--gutter-wide);
-}
-
-.hero__intro {
-  max-width: 28rem;
-  font-size: 1.125rem;
-  line-height: 1.6;
-}
-
 .hero__lead {
-  font-weight: 700;
-  color: hsl(var(--foreground) / 0.85);
+  margin-top: 1.75rem;
+  max-width: 34rem;
+  font-size: clamp(1.25rem, 1.9vw, 1.75rem);
+  font-weight: 600;
+  line-height: 1.35;
 }
 
-.hero__name {
-  margin-top: 0.5rem;
-  font-weight: 700;
-  font-size: 1rem;
-  color: hsl(var(--primary-text));
+.hero__text {
+  margin-top: 0.9rem;
+  max-width: 34rem;
+  font-size: 1.0625rem;
+  line-height: 1.65;
 }
 
 .hero__actions {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+  margin-top: 2rem;
+}
+
+.hero__buttons {
+  display: flex;
+  flex-wrap: wrap;
   gap: 0.75rem;
 }
 
-@media (max-width: 640px) {
-  .hero__foot {
-    flex-direction: column;
-    align-items: flex-start;
+.hero__status {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  margin-top: 1.75rem;
+}
+
+.hero__status::before {
+  content: '';
+  flex: none;
+  margin-top: 0.5em;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: hsl(var(--success));
+  box-shadow: 0 0 0 4px hsl(var(--success) / 0.15);
+}
+
+.hero__media {
+  position: relative;
+  z-index: 1;
+  align-self: end;
+  justify-self: end;
+  width: min(100%, calc(100svh - 8rem), 44rem);
+}
+
+.hero__photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  /* Head, neck and shoulders only: fade the bottom edge into the page. */
+  -webkit-mask-image: linear-gradient(to bottom, #000 58%, transparent 98%);
+  mask-image: linear-gradient(to bottom, #000 58%, transparent 98%);
+}
+
+/* Tablet and phone: photo on top, text below, buttons stacked at full width. */
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+    align-content: start;
+    gap: 0;
+    padding-top: 6rem;
   }
 
-  /* Stack the buttons at the same full width so they line up. */
-  .hero__actions {
+  .hero__media {
+    order: -1;
+    justify-self: center;
+    width: min(78vw, 22rem);
+    /* The name starts over the faded bottom of the photo. */
+    margin-bottom: -3rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero__buttons {
     flex-direction: column;
     width: 100%;
   }
 
-  .hero__actions .btn {
+  .hero__buttons .btn {
     width: 100%;
   }
 }

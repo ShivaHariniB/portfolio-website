@@ -18,6 +18,7 @@
   --accent-foreground: 330 52% 28%;
   --border: 0 0% 92%;
   --ring: 260 80% 65%;
+  --success: 145 63% 34%;
 
   --radius: 0.5rem;
   --radius-sm: 1rem;
@@ -48,6 +49,7 @@
   --accent-foreground: 0 0% 100%;
   --border: 220 10% 18%;
   --ring: 334 58% 36%;
+  --success: 145 63% 49%;
 
   --shadow-card: 0 18px 50px -18px hsl(334 56% 40% / 0.1);
   color-scheme: dark;
