@@ -21,10 +21,16 @@ export interface Project {
 
 export interface TimelineEntry {
   id: string
+  /** Work gets a solid dot on the line, education a dashed one. */
+  kind: 'work' | 'education'
+  /** Shown beside the line on wide screens. */
+  year: string
   period: string
   title: string
   org: string
   points: string[]
+  /** Technologies, shown as small tags under the points. */
+  tags?: string[]
 }
 
 export interface SkillGroup {

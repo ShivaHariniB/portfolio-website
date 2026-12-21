@@ -1,16 +1,24 @@
+/*
+ * One path for work and education. Wide screens: a year on the left, the line,
+ * then the card. Phones: the line moves to the left edge and the year is dropped
+ * (the card already shows its dates).
+ */
 .timeline {
+  --year-width: 5rem;
+  --column-gap: 3rem;
+  --line-x: calc(var(--year-width) + var(--column-gap) / 2);
   position: relative;
   display: grid;
-  gap: 1.25rem;
+  gap: 1.75rem;
   margin: 0;
-  padding: 0 0 0 1.75rem;
+  padding: 0;
   list-style: none;
 }
 
 .timeline::before {
   content: '';
   position: absolute;
-  left: calc(0.3rem - 1.5px);
+  left: calc(var(--line-x) - 1.5px);
   top: 0.4rem;
   bottom: 0.4rem;
   width: 3px;
@@ -21,49 +29,108 @@
 
 .timeline__item {
   position: relative;
+  display: grid;
+  grid-template-columns: var(--year-width) minmax(0, 1fr);
+  column-gap: var(--column-gap);
 }
 
+.timeline__year {
+  padding-top: 1.25rem;
+  text-align: right;
+  font-weight: 600;
+  color: hsl(var(--muted-foreground));
+}
+
+/* Work is a solid dot, education a dashed ring. The ring matches the section background. */
 .timeline__item::before {
   content: '';
   position: absolute;
-  left: -1.95rem;
-  top: 1.05rem;
+  left: var(--line-x);
+  top: 1.4rem;
   width: 1rem;
   height: 1rem;
+  translate: -50% 0;
   border-radius: 50%;
-  /* Pink center with a thick black ring. */
   background: hsl(var(--primary));
-  border: 4px solid hsl(0 0% 4%);
+  border: 4px solid hsl(var(--accent));
+}
+
+.timeline__item--education::before {
+  background: hsl(var(--accent));
+  border: 2px dashed hsl(var(--primary));
 }
 
 /* Surface comes from <Card>. */
 .timeline__card {
-  padding: 1.25rem 1.5rem;
+  padding: 1.5rem;
+}
+
+.timeline__item--education .timeline__card {
+  border-style: dashed;
 }
 
 .timeline__period {
   font-size: 0.8125rem;
-  color: hsl(var(--muted-foreground));
+  font-weight: 600;
+  color: hsl(var(--primary-text));
 }
 
 .timeline__title {
   margin: 0.25rem 0 0;
-  font-size: 1.125rem;
+  font-size: 1.25rem;
   font-weight: 700;
 }
 
 .timeline__org {
   font-size: 0.9375rem;
-  font-weight: 500;
-  color: hsl(var(--primary-text));
+  color: hsl(var(--muted-foreground));
 }
 
 .timeline__points {
   display: grid;
   gap: 0.4rem;
-  margin: 0.75rem 0 0;
+  margin: 0.9rem 0 0;
   padding-left: 1.1rem;
   list-style: disc;
-  font-size: 0.875rem;
-  line-height: 1.45;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+}
+
+.timeline__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.9rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.timeline__tags li {
+  padding: 0.15rem 0.7rem;
+  border-radius: 9999px;
+  background: hsl(var(--primary) / 0.14);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: hsl(var(--primary-text));
+}
+
+@media (max-width: 640px) {
+  .timeline {
+    --year-width: 0rem;
+    --column-gap: 0rem;
+    --line-x: 0.5rem;
+  }
+
+  .timeline__item {
+    grid-template-columns: minmax(0, 1fr);
+    padding-left: 2rem;
+  }
+
+  .timeline__year {
+    display: none;
+  }
+
+  .timeline__card {
+    padding: 1.15rem;
+  }
 }
