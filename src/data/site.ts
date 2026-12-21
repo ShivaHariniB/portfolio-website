@@ -22,6 +22,7 @@ export const site = {
   nav: [
     { id: 'home', label: 'Home' },
     { id: 'experience', label: 'Experience' },
+    { id: 'work', label: 'Work' },
     { id: 'about', label: 'About' },
   ],
 } as const

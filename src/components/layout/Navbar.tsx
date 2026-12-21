@@ -26,7 +26,7 @@ export function Navbar({ active, theme, onToggleTheme }: NavbarProps) {
         </button>
         <ul className="navbar__links">
           {site.nav.map((item) => (
-            <li key={item.id}>
+            <li key={item.id} className={item.id === 'home' ? 'navbar__home' : undefined}>
               <a
                 href={`#${item.id}`}
                 className={active === item.id ? 'navbar__link navbar__link--active' : 'navbar__link'}

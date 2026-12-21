@@ -62,8 +62,28 @@
   color: hsl(var(--primary-text));
 }
 
+/* Five items have to fit on a phone: tighten the spacing. */
 @media (max-width: 420px) {
+  .navbar {
+    gap: 0.25rem;
+  }
+
+  .navbar__links {
+    gap: 0;
+  }
+
+  /* Home is where the page starts, so it is the one to drop on a phone. */
+  .navbar__home {
+    display: none;
+  }
+
   .navbar__link {
-    padding-inline: 0.55rem;
+    padding-inline: 0.4rem;
+    font-size: 0.8125rem;
+  }
+
+  .navbar .btn {
+    padding-inline: 0.85rem;
+    font-size: 0.8125rem;
   }
 }

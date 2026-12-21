@@ -4,8 +4,18 @@ export interface Project {
   subtitle: string
   /** Path to a thumbnail under src/assets or public. Optional until the project ships. */
   image?: string
+  /** Optional dark-theme version of `image`. Without it, `image` is used in both themes. */
+  imageDark?: string
   /** Live URL or case-study link. */
   href?: string
+  /** GitHub repository, shown as a "View code" button. */
+  repo?: string
+  /** Short summary, shown on the project's card. */
+  description?: string
+  /** Bullet points, shown on the project's card. */
+  highlights?: string[]
+  /** Technologies used, shown on the project's card. */
+  tech?: string[]
   status: 'live' | 'soon'
 }
 
