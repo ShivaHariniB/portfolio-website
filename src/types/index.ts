@@ -29,8 +29,6 @@ export interface TimelineEntry {
   title: string
   org: string
   points: string[]
-  /** Technologies, shown as small tags under the points. */
-  tags?: string[]
 }
 
 export interface SkillGroup {
