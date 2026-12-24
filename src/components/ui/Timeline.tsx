@@ -26,13 +26,6 @@ export function Timeline({ entries }: { entries: TimelineEntry[] }) {
                   ))}
                 </ul>
               )}
-              {entry.tags && (
-                <ul className="timeline__tags" aria-label="Technologies">
-                  {entry.tags.map((tag) => (
-                    <li key={tag}>{tag}</li>
-                  ))}
-                </ul>
-              )}
             </Card>
           </Reveal>
         </li>

@@ -96,24 +96,6 @@
   line-height: 1.6;
 }
 
-.timeline__tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem;
-  margin: 0.9rem 0 0;
-  padding: 0;
-  list-style: none;
-}
-
-.timeline__tags li {
-  padding: 0.15rem 0.7rem;
-  border-radius: 9999px;
-  background: hsl(var(--primary) / 0.14);
-  font-size: 0.75rem;
-  font-weight: 600;
-  color: hsl(var(--primary-text));
-}
-
 @media (max-width: 640px) {
   .timeline {
     --year-width: 0rem;
