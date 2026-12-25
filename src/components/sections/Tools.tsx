@@ -1,19 +1,15 @@
 import type { CSSProperties } from 'react'
 import { Section } from '@/components/layout/Section'
 import { Card } from '@/components/ui/Card'
-import { SectionHeading } from '@/components/ui/SectionHeading'
 import { logos } from '@/data/logos'
 import { tools } from '@/data/tools'
 import './Tools.css'
 
 export function Tools() {
   return (
-    <Section className="tools" labelledBy="tools-title" contained={false}>
-      <div className="container">
-        {/* <SectionHeading id="tools-title" title="Tools & Platforms" spaced /> */}
-      </div>
+    <Section className="tools" contained={false}>
       <div className="tools__viewport">
-        <ul className="tools__track">
+        <ul className="tools__track" aria-label="Tools and platforms">
           {/* The list is rendered twice so the loop is seamless. */}
           {[...tools, ...tools].map((name, i) => {
             const logo = logos[name]

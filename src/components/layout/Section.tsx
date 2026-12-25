@@ -4,7 +4,7 @@ import { cx } from '@/utils/cx'
 interface SectionProps {
   id?: string
   /** id of the heading that names this section (for screen readers). */
-  labelledBy: string
+  labelledBy?: string
   className?: string
   /** Extra classes for the centered container inside the section. */
   containerClassName?: string
