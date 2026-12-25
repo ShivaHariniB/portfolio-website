@@ -8,7 +8,7 @@ import './Skills.css'
 
 export function Skills() {
   return (
-    <Section labelledBy="skills-title">
+    <Section id="skills" labelledBy="skills-title">
       <SectionHeading id="skills-title" title="Skills" spaced />
       <div className="skills__rows">
         {skillGroups.map((group, i) => (

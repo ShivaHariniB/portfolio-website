@@ -1,80 +1,53 @@
 import { Section } from '@/components/layout/Section'
-import { Button } from '@/components/ui/Button'
+import { Contact } from '@/components/sections/Contact'
 import { Reveal } from '@/components/ui/Reveal'
 import { SectionHeading } from '@/components/ui/SectionHeading'
-import { SocialLinks } from '@/components/ui/SocialLinks'
 import { site } from '@/data/site'
 import './About.css'
 
-const STATS = [
-  { value: '3+', label: 'Years shipping' },
-  { value: '3', label: 'Production apps' },
-  { value: '2027', label: 'MSIS, UW Foster' },
+const PARAGRAPHS = [
+  "My favorite moment? Building something go from a customer's request to a working feature on their screen.",
+  "I once spent two days chasing a time-zone bug on a sales screen with only one Mac device to test on. I don't give up easily.",
+  "Off the clock, I'm collecting Washington hikes, with Rattlesnake Ledge, Lake 22, Franklin Falls and a couple more ticked off so far. I'm always open to suggestions for the next one.",
 ]
 
 export function About() {
   return (
-    <Section id="about" labelledBy="about-title" className="about" contained={false}>
-      <div className="container about__top">
-        <Reveal>
-          <SectionHeading
-            id="about-title"
-            title={`Hi, I'm ${site.firstName}`}
-            align="start"
-            accent
-            reveal={false}
-          />
-          <p className="about__text text-lead">
-            A <strong>software engineer</strong> with three years of shipping web and mobile apps: a React
-            bidding platform for a US client, a cross-platform sales app, and <strong>Zoho Inventory</strong>.
-            Now I'm pursuing a Master of Science in Information Systems at the{' '}
-            <strong>University of Washington</strong>, adding data, analytics and cloud to what I already
-            build.
+    <Section id="about" labelledBy="about-title" containerClassName="about">
+      <Reveal>
+        <SectionHeading id="about-title" title="About Me" align="start" accent reveal={false} />
+        {PARAGRAPHS.map((paragraph) => (
+          <p key={paragraph} className="about__text text-lead">
+            {paragraph}
           </p>
+        ))}
+      </Reveal>
 
-          <dl className="about__stats">
-            {STATS.map((s) => (
-              <div key={s.label}>
-                <dt className="sr-only">{s.label}</dt>
-                <dd className="about__stat-value">{s.value}</dd>
-                <dd className="about__stat-label" aria-hidden="true">
-                  {s.label}
-                </dd>
-              </div>
-            ))}
-          </dl>
+      <Reveal delay={120} className="about__media">
+        <picture>
+          <source
+            type="image/avif"
+            srcSet={site.aboutPhoto.sources.avif}
+            sizes="(max-width: 860px) 16rem, 30rem"
+          />
+          <source
+            type="image/webp"
+            srcSet={site.aboutPhoto.sources.webp}
+            sizes="(max-width: 860px) 16rem, 30rem"
+          />
+          <img
+            className="about__photo"
+            src={site.aboutPhoto.img.src}
+            width={site.aboutPhoto.img.w}
+            height={site.aboutPhoto.img.h}
+            alt={site.name}
+            loading="lazy"
+            decoding="async"
+          />
+        </picture>
+      </Reveal>
 
-          <SocialLinks className="about__social" />
-
-          <Button href="#experience" arrow className="about__cta">
-            View Experience
-          </Button>
-        </Reveal>
-
-        <Reveal delay={120}>
-          <picture>
-            <source
-              type="image/avif"
-              srcSet={site.aboutPhoto.sources.avif}
-              sizes="(max-width: 760px) 16rem, 21rem"
-            />
-            <source
-              type="image/webp"
-              srcSet={site.aboutPhoto.sources.webp}
-              sizes="(max-width: 760px) 16rem, 21rem"
-            />
-            <img
-              className="about__photo"
-              src={site.aboutPhoto.img.src}
-              width={site.aboutPhoto.img.w}
-              height={site.aboutPhoto.img.h}
-              alt={site.name}
-              loading="lazy"
-              decoding="async"
-            />
-          </picture>
-        </Reveal>
-      </div>
+      <Contact />
     </Section>
   )
 }

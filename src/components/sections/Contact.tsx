@@ -1,5 +1,4 @@
 import { FiDownload } from 'react-icons/fi'
-import { Section } from '@/components/layout/Section'
 import { Button } from '@/components/ui/Button'
 import { Reveal } from '@/components/ui/Reveal'
 import { SectionHeading } from '@/components/ui/SectionHeading'
@@ -10,9 +9,10 @@ import './Contact.css'
 const LinkedInIcon = logos.LinkedIn.icon
 const GitHubIcon = logos.GitHub.icon
 
+/** The "Let's connect" block. It sits inside the About section, centered under the intro. */
 export function Contact() {
   return (
-    <Section id="contact" labelledBy="contact-title">
+    <div id="contact" className="contact">
       <SectionHeading
         id="contact-title"
         title="Let's connect"
@@ -35,6 +35,6 @@ export function Contact() {
           </Button>
         </div>
       </Reveal>
-    </Section>
+    </div>
   )
 }

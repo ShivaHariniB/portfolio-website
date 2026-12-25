@@ -11,7 +11,7 @@ export const site = {
   linkedin: 'https://www.linkedin.com/in/shiva-harini-balakumaran-605ba2171/',
   github: 'https://github.com/ShivaHariniB',
   heroTitle: ['Harini', 'Balakumaran'] as const,
-  heroLead: 'Software engineer. I build web and mobile apps with React, Java and Kotlin.',
+  heroLead: "Software engineer. I've built sales, auction and inventory apps for web and mobile.",
   heroText:
     "Three years at Zoho, GoFrugal and Star Systems. Now doing my Master's in Information Systems at the University of Washington.",
   heroStatus: 'Open to full-time roles in the Greater Seattle area',
@@ -23,6 +23,6 @@ export const site = {
     { id: 'home', label: 'Home' },
     { id: 'experience', label: 'Experience' },
     { id: 'work', label: 'Work' },
-    { id: 'about', label: 'About' },
+    { id: 'skills', label: 'Skills' },
   ],
 } as const
