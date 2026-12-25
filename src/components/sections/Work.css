@@ -1,20 +1,20 @@
-/* One column on phones, two on tablets, three on desktop. */
+/*
+ * One card fills the row, two split it, three or more sit three to a row.
+ * Narrow screens drop columns once a card would be under 18rem.
+ */
 .work__grid {
+  --work-gap: 1.75rem;
   display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 1.75rem;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(max(min(100%, 18rem), (100% - 2 * var(--work-gap)) / 3), 1fr)
+  );
+  gap: var(--work-gap);
 }
 
-@media (min-width: 640px) {
-  .work__grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-@media (min-width: 1024px) {
-  .work__grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
+/* Lets a card lay itself out by its own width. */
+.work__grid > li {
+  container-type: inline-size;
 }
 
 .work__reveal {
@@ -62,7 +62,7 @@
   display: none;
 }
 
-.work-card__soon {
+.work-card__label {
   font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.08em;
@@ -72,7 +72,7 @@
 }
 
 /* Over a screenshot the label becomes a small pill in the corner, clear of the picture's own text. */
-.work-card__shot ~ .work-card__soon {
+.work-card__shot ~ .work-card__label {
   align-self: end;
   justify-self: start;
   margin: 0 0 0.75rem 0.75rem;
@@ -118,8 +118,25 @@
 }
 
 .work-card__links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem;
   margin-top: auto;
+}
+
+/* A card with a whole row to itself puts the picture beside the text, so it doesn't grow too tall. */
+@container (min-width: 48rem) {
+  .work-card {
+    flex-direction: row;
+  }
+
+  .work-card__media {
+    flex: 0 0 55%;
+  }
+
+  .work-card__body {
+    justify-content: center;
+    padding: 2rem;
+  }
+
+  .work-card__links {
+    margin-top: 0;
+  }
 }

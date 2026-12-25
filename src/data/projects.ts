@@ -4,8 +4,9 @@ import type { Project } from '@/types'
 
 /**
  * Add a new project by appending an object here and the Work section picks it up.
+ * Only projects with status 'live' are shown; 'soon' ones are drafts and stay hidden.
  * Only `id`, `title`, `subtitle` and `status` are required. Add `image` (+ `imageDark`), `description`,
- * `highlights`, `tech`, `repo` (GitHub) or `href` (live site) and the card shows them.
+ * `highlights`, `tech` or `href` (live site) and the card shows them.
  */
 export const projects: Project[] = [
   {
@@ -20,7 +21,6 @@ export const projects: Project[] = [
       'Works on phones, supports light and dark themes, and turns motion off for visitors who ask for less of it.',
     ],
     tech: ['React', 'TypeScript', 'Vite', 'React Router', 'Playwright', 'AWS Amplify'],
-    repo: 'https://github.com/ShivaHariniB/portfolio-website',
     status: 'live',
   },
   {

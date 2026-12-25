@@ -8,8 +8,6 @@ export interface Project {
   imageDark?: string
   /** Live URL or case-study link. */
   href?: string
-  /** GitHub repository, shown as a "View code" button. */
-  repo?: string
   /** Short summary, shown on the project's card. */
   description?: string
   /** Bullet points, shown on the project's card. */

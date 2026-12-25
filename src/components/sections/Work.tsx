@@ -7,6 +7,9 @@ import { projects } from '@/data/projects'
 import { cx } from '@/utils/cx'
 import './Work.css'
 
+// Drafts ('soon') stay hidden. The grid sizes its columns to however many cards are left.
+const liveProjects = projects.filter((project) => project.status === 'live')
+
 export function Work() {
   return (
     <Section id="work" labelledBy="work-title">
@@ -18,7 +21,7 @@ export function Work() {
       />
 
       <ul className="work__grid">
-        {projects.map((project, i) => (
+        {liveProjects.map((project, i) => (
           <li key={project.id}>
             <Reveal delay={i * 90} className="work__reveal">
               <Card as="article" interactive className="work-card">
@@ -39,9 +42,7 @@ export function Work() {
                       loading="lazy"
                     />
                   )}
-                  <span className="work-card__soon">
-                    {project.status === 'live' ? 'Live project' : 'Coming soon'}
-                  </span>
+                  <span className="work-card__label">Live project</span>
                 </div>
                 <div className="work-card__body">
                   <div>
@@ -57,18 +58,11 @@ export function Work() {
                     </ul>
                   )}
                   {project.tech && <p className="work-card__tech">{project.tech.join(' · ')}</p>}
-                  {(project.repo || project.href) && (
+                  {project.href && (
                     <div className="work-card__links">
-                      {project.repo && (
-                        <Button href={project.repo} variant="outline" arrow external>
-                          View code
-                        </Button>
-                      )}
-                      {project.status === 'live' && project.href && (
-                        <Button href={project.href} variant="outline" arrow external>
-                          View
-                        </Button>
-                      )}
+                      <Button href={project.href} variant="outline" arrow external>
+                        View
+                      </Button>
                     </div>
                   )}
                 </div>
