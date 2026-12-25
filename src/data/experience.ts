@@ -24,7 +24,6 @@ export const career: TimelineEntry[] = [
       'Fixed production support tickets and shipped enhancements from user feedback during customer onboarding.',
       'Maintained day-to-day operational stability for the EarnSmart application following the GoFrugal–Zoho integration.',
     ],
-    tags: ['React', 'Java', 'Kotlin', 'Android'],
   },
   {
     id: 'gofrugal',
@@ -39,7 +38,6 @@ export const career: TimelineEntry[] = [
       'Delivered biweekly fixes and minor enhancements, alongside larger feature integrations taking 2–4 weeks from build to release.',
       'Managed the Jenkins pipeline across development, testing and production, and published regular releases to Google Play.',
     ],
-    tags: ['React', 'Cordova', 'Jenkins', 'Google Play'],
   },
   {
     id: 'star',
@@ -55,7 +53,6 @@ export const career: TimelineEntry[] = [
       'Built the admin portal end to end: the same screens as the seller portal, plus extra admin features.',
       'Owned modules from design through release, made the layout responsive across breakpoints, and fixed bugs and support tickets.',
     ],
-    tags: ['React.js', 'Seller portal', 'Admin portal', 'Responsive design'],
   },
   {
     id: 'anna',

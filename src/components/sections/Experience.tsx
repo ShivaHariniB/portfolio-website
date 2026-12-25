@@ -9,7 +9,7 @@ export function Experience() {
     <Section id="experience" labelledBy="experience-title" className="experience">
       <SectionHeading
         id="experience-title"
-        title="Experience and education"
+        title="Experience and Education"
         lead="Eight years: B.Tech, three roles shipping web and mobile apps, now an M.S. at the University of Washington."
         spaced
       />

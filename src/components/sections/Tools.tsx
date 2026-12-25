@@ -10,7 +10,7 @@ export function Tools() {
   return (
     <Section className="tools" labelledBy="tools-title" contained={false}>
       <div className="container">
-        <SectionHeading id="tools-title" title="Tools & Platforms" spaced />
+        {/* <SectionHeading id="tools-title" title="Tools & Platforms" spaced /> */}
       </div>
       <div className="tools__viewport">
         <ul className="tools__track">
