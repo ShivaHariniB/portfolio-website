@@ -6,7 +6,7 @@ import { site } from '@/data/site'
 import './About.css'
 
 const PARAGRAPHS = [
-  "My favorite moment? Building something go from a customer's request to a working feature on their screen.",
+  "My favorite moment? Building something from a customer's request to a working feature on their screen.",
   "I once spent two days chasing a time-zone bug on a sales screen with only one Mac device to test on. I don't give up easily.",
   "Off the clock, I'm collecting Washington hikes, with Rattlesnake Ledge, Lake 22, Franklin Falls and a couple more ticked off so far. I'm always open to suggestions for the next one.",
 ]
