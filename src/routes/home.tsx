@@ -13,7 +13,14 @@ import { Footer } from '@/components/layout/Footer'
 const SPY_IDS = ['home', 'experience', 'work', 'skills', 'contact'] as const
 
 export function meta() {
-  return [{ title: 'Harini Balakumaran | Software Engineer & Data-Driven Builder' }, { name: 'description', content: '...' }]
+  return [
+    { title: 'Harini Balakumaran | Software Engineer & Data-Driven Builder' },
+    {
+      name: 'description',
+      content:
+        "Harini Balakumaran, software engineer in Seattle. I've built sales, auction and inventory apps for web and mobile. MSIS student at UW.",
+    },
+  ]
 }
 
 export default function Home() {

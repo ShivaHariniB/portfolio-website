@@ -33,7 +33,7 @@ export const career: TimelineEntry[] = [
     title: 'App Developer',
     org: 'GoFrugal Technologies · Member of Technical Staff',
     points: [
-      'Owned the EarnSmart cross-platform sales-rep app (React + Cordova for Android/iOS), serving 50,000+ field sales representatives with order management, returns, location tracking, and transaction workflows..',
+      'Owned the EarnSmart cross-platform sales-rep app (React + Cordova for Android/iOS), serving 50,000+ field sales representatives with order management, returns, location tracking, and transaction workflows.',
       'Maintained and supported native deep-linking between the React app and Java/Android Bluetooth receipt-printing apps, coordinating with product owners and customers to resolve field issues.',
       'Delivered biweekly fixes and minor enhancements, alongside larger feature integrations taking 2–4 weeks from build to release.',
       'Managed the Jenkins pipeline across development, testing and production, and published regular releases to Google Play.',
