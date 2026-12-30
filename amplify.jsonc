@@ -1,0 +1,10 @@
+{
+  "name": "portfolio-website",
+  "deploy": {
+    "install": "npm ci",
+    "build": "npm run build",
+    "output_directory": "build/client",
+  },
+  // Unknown addresses load React Router's shell, which shows the "Page not found" page.
+  "spa_fallback": "/__spa-fallback.html",
+}
