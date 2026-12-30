@@ -121,14 +121,16 @@
   margin-top: auto;
 }
 
-/* A card with a whole row to itself puts the picture beside the text, so it doesn't grow too tall. */
-@container (min-width: 48rem) {
+/* A very wide card puts the picture beside the text. Any narrower and the picture gets cropped. */
+@container (min-width: 68rem) {
   .work-card {
     flex-direction: row;
   }
 
   .work-card__media {
     flex: 0 0 55%;
+    /* Without this the screenshot's own width wins over the 55% and squeezes the text. */
+    min-width: 0;
   }
 
   .work-card__body {

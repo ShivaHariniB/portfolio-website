@@ -63,7 +63,7 @@
 }
 
 /* Five items have to fit on a phone: tighten the spacing. */
-@media (max-width: 420px) {
+@media (max-width: 520px) {
   .navbar {
     gap: 0.25rem;
   }
@@ -85,5 +85,21 @@
   .navbar .btn {
     padding-inline: 0.85rem;
     font-size: 0.8125rem;
+  }
+}
+
+/* Smallest phones: keep a margin on both sides. */
+@media (max-width: 360px) {
+  .navbar__theme {
+    width: 2.25rem;
+    height: 2.25rem;
+  }
+
+  .navbar__link {
+    padding-inline: 0.3rem;
+  }
+
+  .navbar .btn {
+    padding-inline: 0.65rem;
   }
 }
