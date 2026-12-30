@@ -10,7 +10,7 @@ export function Experience() {
       <SectionHeading
         id="experience-title"
         title="Experience and Education"
-        lead="Eight years: B.Tech, three roles shipping web and mobile apps, now an M.S. at the University of Washington."
+        lead="I'm doing my M.S. in Information Systems at the University of Washington. Before that, I built web and mobile apps for three years, after a B.Tech in IT."
         spaced
       />
       <Timeline entries={career} />

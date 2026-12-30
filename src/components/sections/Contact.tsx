@@ -15,8 +15,8 @@ export function Contact() {
     <div id="contact" className="contact">
       <SectionHeading
         id="contact-title"
-        title="Let's connect"
-        lead="Email is the best way to reach me. I'm based in Seattle, WA."
+        title="Your turn, say hello!"
+        lead="Have an opportunity, or something cool to build together? I'd love to hear from you. I'm based in Seattle, WA."
       />
       <Reveal delay={100}>
         <div className="contact__actions">

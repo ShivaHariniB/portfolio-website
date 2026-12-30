@@ -6,6 +6,8 @@ export const site = {
   /** Full legal name, shown in the footer. */
   fullName: 'Shiva Harini Balakumaran',
   firstName: 'Harini',
+  /** Live address. Link previews need the full address of the preview image. */
+  url: 'https://portfolio-website-k6db22.amplify.app',
   email: 'hariniavish@gmail.com',
   location: 'Seattle, WA',
   linkedin: 'https://www.linkedin.com/in/shiva-harini-balakumaran-605ba2171/',
@@ -14,7 +16,7 @@ export const site = {
   heroLead: "Software engineer. I've built sales, auction and inventory apps for web and mobile.",
   heroText:
     "Three years at Zoho, GoFrugal and Star Systems. Now doing my Master's in Information Systems at the University of Washington.",
-  heroStatus: 'Open to full-time roles in the Greater Seattle area',
+  heroStatus: 'Permanent Resident · Open to full-time roles in Seattle',
   /** Place the PDF at public/Harini_Resume.pdf */
   resume: '/Harini_Resume.pdf',
   heroPhoto,

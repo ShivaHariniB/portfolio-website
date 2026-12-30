@@ -1,15 +1,24 @@
 import type { TimelineEntry } from '@/types'
 
-/** One list for work and education, newest first. The Timeline draws it as a single path. */
+/** One list for work, education and the move, newest first. The Timeline draws it as a single path. */
 export const career: TimelineEntry[] = [
   {
     id: 'uw',
     kind: 'education',
     year: '2027',
-    period: 'Expected Jun 2027',
+    period: 'Jun 2026 – Expected Jun 2027',
     title: 'M.S. Information Systems',
     org: 'University of Washington, Foster School of Business',
     points: ['Business data analytics, statistical modeling and generative AI workflows.'],
+  },
+  {
+    id: 'move',
+    kind: 'other',
+    year: '2024',
+    period: 'Nov 2024 – Jun 2026',
+    title: 'Moved to the United States',
+    org: 'Seattle area',
+    points: ["Relocated to the Seattle area and settled in before starting my master's."],
   },
   {
     id: 'zoho',

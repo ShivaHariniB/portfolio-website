@@ -13,12 +13,7 @@ const liveProjects = projects.filter((project) => project.status === 'live')
 export function Work() {
   return (
     <Section id="work" labelledBy="work-title">
-      <SectionHeading
-        id="work-title"
-        title="Latest Work"
-        lead="Projects I'm building, added here one by one as they ship."
-        spaced
-      />
+      <SectionHeading id="work-title" title="Latest Work" lead="What I've been working on." spaced />
 
       <ul className="work__grid">
         {liveProjects.map((project, i) => (

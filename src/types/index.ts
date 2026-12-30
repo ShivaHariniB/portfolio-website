@@ -19,8 +19,8 @@ export interface Project {
 
 export interface TimelineEntry {
   id: string
-  /** Work gets a solid dot on the line, education a dashed one. */
-  kind: 'work' | 'education'
+  /** Education gets a dashed dot on the line, everything else a solid one. */
+  kind: 'work' | 'education' | 'other'
   /** Shown beside the line on wide screens. */
   year: string
   period: string

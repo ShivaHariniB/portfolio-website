@@ -6,6 +6,7 @@ import { Hero } from '@/components/sections/Hero'
 import { Skills } from '@/components/sections/Skills'
 import { Tools } from '@/components/sections/Tools'
 import { Work } from '@/components/sections/Work'
+import { site } from '@/data/site'
 import { useTheme } from '@/hooks/useTheme'
 import { useScrollSpy } from '@/hooks/useScrollSpy'
 import { Footer } from '@/components/layout/Footer'
@@ -13,13 +14,18 @@ import { Footer } from '@/components/layout/Footer'
 const SPY_IDS = ['home', 'experience', 'work', 'skills', 'contact'] as const
 
 export function meta() {
+  const title = `${site.name} | Software Engineer`
+  const description = `${site.name}, software engineer in Seattle. I've built sales, auction and inventory apps for web and mobile. MSIS student at UW.`
   return [
-    { title: 'Harini Balakumaran | Software Engineer & Data-Driven Builder' },
-    {
-      name: 'description',
-      content:
-        "Harini Balakumaran, software engineer in Seattle. I've built sales, auction and inventory apps for web and mobile. MSIS student at UW.",
-    },
+    { title },
+    { name: 'description', content: description },
+    // What LinkedIn, Slack and messaging apps show when the link is shared.
+    { property: 'og:type', content: 'website' },
+    { property: 'og:url', content: site.url },
+    { property: 'og:title', content: title },
+    { property: 'og:description', content: description },
+    { property: 'og:image', content: `${site.url}/preview.jpg` },
+    { name: 'twitter:card', content: 'summary_large_image' },
   ]
 }
 
